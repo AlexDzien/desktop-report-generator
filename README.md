@@ -4,6 +4,10 @@ Desktop tool for turning a campaign specialist's notes into a reviewed client re
 
 Generator porządkuje miesięczne podsumowania kampanii Google Ads. Specjalista wybiera klienta, opisuje działania i wyniki, sprawdza treść przygotowaną przez asystenta i zapisuje raport do historii. Aplikacja umożliwia przygotowanie wydruku z danymi klienta i identyfikacją firmy.
 
+## Schemat działania
+
+![Specjalista wybiera klienta, wpisuje wyniki w kreatorze i sprawdza szkic AI. Raport można zapisać w lokalnej historii lub przygotować do wydruku.](docs/images/campaign-report-workflow.png)
+
 ## Proces
 
 1. Karta klienta przechowuje jego dane i historię raportów.
